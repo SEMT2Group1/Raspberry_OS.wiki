@@ -19,4 +19,5 @@ Only use 16 GB+ Micro SD cards!
 ### How to connect:
 
 Default SSID: CASPER
+
 Default Password: CasperGroup1
