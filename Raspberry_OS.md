@@ -10,4 +10,8 @@
 
 ### Then Download the CASP.ER OS image:
 
+Warning its a 16 GB .img backup file!
+
+Only use 16 GB+ Micro SD cards!
+
 insert link
