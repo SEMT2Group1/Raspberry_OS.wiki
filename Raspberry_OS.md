@@ -1,6 +1,6 @@
-Welcome to the Raspberry_OS wiki!
+# Welcome to the Raspberry_OS wiki!
 
-How to install:
+## How to install:
  
 ### First get SD card flasher:
 
