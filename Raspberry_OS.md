@@ -14,4 +14,4 @@ Warning its a 16 GB .img backup file!
 
 Only use 16 GB+ Micro SD cards!
 
-insert link
+[CASP.ER Rasbian Install](https://drive.google.com/a/student.gu.se/file/d/0B4QWoteKbaMSYUFDZ3ZzXzlYN2c/view?usp=sharing)
